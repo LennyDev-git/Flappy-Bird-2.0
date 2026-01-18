@@ -1,0 +1,46 @@
+/* Minimal, fixed-size layout */
+* { box-sizing: border-box; }
+html,body { height:100%; margin:0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; }
+body {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(#7ec8d4, #bfeefc);
+  overflow:hidden;
+}
+
+/* Canvas fixed */
+canvas#gameCanvas {
+  width: 400px;
+  height: 600px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  display:block;
+  background: #70c5ce;
+  touch-action: manipulation;
+}
+
+.ui { position:absolute; top:16px; left:16px; color:#042; pointer-events:none; }
+.title { font-weight:700; font-size:16px; color:#01303a; }
+.hint { font-size:12px; opacity:0.9; }
+
+/* Overlay center panel */
+.overlay {
+  position:absolute; inset:0;
+  display:flex; align-items:center; justify-content:center;
+  pointer-events:auto;
+}
+.panel {
+  width:320px; padding:16px; border-radius:10px;
+  background: rgba(0,0,0,0.28);
+  text-align:center; color:#fff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+}
+.panel h2 { margin:4px 0 8px; font-size:20px; color:#fff; }
+.panel p { margin:0 0 12px; font-size:14px; color:#eee; }
+button { background:#ffd34d; border:none; padding:10px 14px; border-radius:8px; font-weight:700; cursor:pointer; color:#222; }
+
+
+
+
+
